@@ -1,0 +1,26 @@
+{
+  "pages": {
+    "en": {
+      "Aktuell frei": "Currently available",
+      "Alles bezahlt.": "All paid.",
+      "Als Nächstes: {0} — {1}, {2}.": "Next up: {0} — {1}, {2}.",
+      "Anfrage ansehen": "View request",
+      "Angefragt": "Requested",
+      "Bestätigen": "Confirm",
+      "Bestätigt, anstehend": "Confirmed, upcoming",
+      "Buchung anlegen": "Create booking",
+      "Buchung bestätigen": "Confirm booking",
+      "Buchung telefonisch anlegen": "Create booking by phone",
+      "Keine offenen Anfragen": "No open requests",
+      "Keine offenen Anfragen — alle Räume sind frei von Terminen.": "No open requests — all rooms are free of appointments.",
+      "Keine offenen Anfragen — nächste Buchung: {0}, {1}": "No open requests — next booking: {0}, {1}",
+      "Neue Anfragen": "New requests",
+      "Nächste belegte Zeiten": "Next occupied times",
+      "Raumanzeige": "Room display",
+      "Zahlung offen": "Payment outstanding",
+      "angefragt": "requested",
+      "{0} warten auf deine Bestätigung.": "{0} awaiting your confirmation."
+    }
+  },
+  "v": 1
+}
